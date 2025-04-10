@@ -1,6 +1,6 @@
 1. ale93111/ajedrez frambuesa
 •Enlace: https://github.com/ale93111/raspberry-chess
-•Descripción: Usa una Raspberry Pi con YOLOv5n para detectar piezas pintadas en rojo/verde y cv2.findChessboardCornersSB() para detectar el tablero, con evaluación en tiempo real.
+•Descripción: Usa una Raspberry Pi con YOLOv5n para detectar piezas pintadas en rojo/verde para detectar el tablero, con evaluación en tiempo real.
 •Diferencias: 
 o Usa piezas coloreadas específicamente para detección
 o No valida reglas de ajedrez explícitamente como lo hará tu movimiento.py .
