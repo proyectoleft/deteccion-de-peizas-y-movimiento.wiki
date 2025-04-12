@@ -1,3 +1,4 @@
+#PROYECTOS SIMILARES
 1. ale93111/ajedrez frambuesa
 •	Enlace: https://github.com/ale93111/raspberry-chess
 •	Descripción: Usa una Raspberry Pi con YOLOv5n para detectar piezas pintadas en rojo/verde y cv2.findChessboardCornersSB() para detectar el tablero, con evaluación en tiempo real.
